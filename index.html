@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aplicación interna de Seferina para gestionar su catálogo, publicaciones, stock y ventas en Mercado Libre.">
+<title>Seferina · Gestión de Catálogo</title>
+<style>
+:root{--ink:#2b2622;--soft:#6a6058;--line:#e4dbd2;--bg:#fbf8f5;--accent:#8a4b2d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:3.5rem 1.25rem}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.25rem;margin:2.75rem 0 .75rem;color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--soft);margin:0}
+li{margin:.45rem 0}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:.65rem .75rem .65rem 0;border-bottom:1px solid var(--line)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Seferina · Gestión de Catálogo</h1>
+<p class="lead">Aplicación interna con la que Seferina, un comercio argentino de velas y aromatizadores, gestiona su propio catálogo y su única cuenta vendedora en Mercado Libre.</p>
+
+<h2>Cómo funciona</h2>
+<ol>
+<li><strong>Carga del catálogo.</strong> Los productos, costos y stock salen de la planilla del negocio.</li>
+<li><strong>Control.</strong> Antes de publicar se revisan título, atributos obligatorios de la categoría, fotos, precio y stock.</li>
+<li><strong>Aprobación.</strong> Una persona responsable del negocio aprueba cada publicación. La aplicación no publica por su cuenta.</li>
+<li><strong>Sincronización.</strong> Se consultan ventas y envíos para mantener el stock al día y evitar vender productos agotados.</li>
+</ol>
+
+<h2>Para qué usa la cuenta de Mercado Libre</h2>
+<table>
+<thead><tr><th>Área</th><th>Uso</th></tr></thead>
+<tbody>
+<tr><td>Publicaciones</td><td>Crear y pausar publicaciones propias, y actualizar su stock.</td></tr>
+<tr><td>Ventas y envíos</td><td>Consultar ventas, envíos y reclamos.</td></tr>
+<tr><td>Preguntas</td><td>Leer preguntas y enviar respuestas aprobadas por una persona.</td></tr>
+<tr><td>Métricas, facturación, publicidad y promociones</td><td>Próxima etapa: consulta para conocer el resultado real del negocio.</td></tr>
+</tbody>
+</table>
+
+<h2>Datos y seguridad</h2>
+<ul>
+<li>Es de uso interno: no se ofrece a otros vendedores ni accede a cuentas de terceros.</li>
+<li>La conexión usa la autorización oficial de Mercado Libre (OAuth 2.0 con PKCE). La aplicación nunca pide ni guarda la contraseña de la cuenta.</li>
+<li>Las credenciales se guardan cifradas y las acciones quedan registradas.</li>
+<li>Los datos de compradores se usan solo para atender sus compras.</li>
+</ul>
+
+<h2>Estado</h2>
+<p>En preparación para su uso con la cuenta de Seferina. El panel de trabajo es privado, por lo que esta página solo presenta la aplicación.</p>
+
+<footer>Aplicación desarrollada por y para Seferina. No es un producto oficial de Mercado Libre.</footer>
+</main>
+</body>
+</html>
